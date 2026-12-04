@@ -5,26 +5,29 @@ Testnet only: tPQAI and tQAI have no monetary value.
 
 ## Latest release
 
-**[PQWERAI Wallet 0.9.0](https://github.com/peppez07/pqwerai-wallet-releases/releases/tag/v0.9.0)** — published
-28 November 2026.
+**[PQWERAI Wallet 0.10.0](https://github.com/peppez07/pqwerai-wallet-releases/releases/tag/v0.10.0)** — testnet
+pre-release, published 3 December 2026.
 
-- Windows x64 MSI installer and portable ZIP, plus the command-line wallet for Linux x64.
-- Bundles the native Windows PQWERAI Core node `a679d60a1`, pinned by SHA-256; every protocol rule is bound in the
-  chain 20778 genesis, so the node needs no fork flags.
-- Smartnode & GhostShield hub: run a Smartnode, manage GhostShield collateral, sponsor wallets and accept sponsorship
-  offers. GhostTurbo status is always shown as provisional, never as final.
+| File | For |
+|---|---|
+| `PQWERAI-Wallet-Full-0.10.0-win-x64.msi` | Windows: the wallet with optional node, mining and AI sharing. Use this one to upgrade from 0.9.4. |
+| `PQWERAI-Wallet-0.10.0-win-x64.msi` | Windows: the wallet only, for a new installation |
+| `pqwerai-wallet-cli-0.10.0-linux-x64.tar.gz` | Linux: command line only |
 
-Quick install (PowerShell): see [pqwerai.com/downloads](https://pqwerai.com/downloads/).
+**Upgrading?** Write down your recovery phrase first. The upgrade from 0.9.4 has not been tested on a separate PC yet.
+
+Download the files from the release page, which also lists the known limits.
 
 ## Verify your download
 
 Every release lists the SHA-256 of each file in `SHA256SUMS`. Check the file you downloaded before running it:
 
 ```powershell
-Get-FileHash .\PQWERAI-Wallet-0.9.0-win-x64.msi -Algorithm SHA256
+Get-FileHash .\PQWERAI-Wallet-Full-0.10.0-win-x64.msi -Algorithm SHA256
 ```
 
-The installer is not code-signed yet, so Windows SmartScreen may warn you before it runs.
+The files are not code-signed yet, so Windows SmartScreen may warn you and Smart App Control may block the wallet.
+Please do not turn off Windows security features to run it.
 
 ## Network
 
