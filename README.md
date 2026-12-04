@@ -5,14 +5,14 @@ Testnet only: tPQAI and tQAI have no monetary value.
 
 ## Latest release
 
-**[PQWERAI Wallet 0.10.1](https://github.com/peppez07/pqwerai-wallet-releases/releases/tag/v0.10.1)** — testnet
+**[PQWERAI Wallet 0.10.2](https://github.com/peppez07/pqwerai-wallet-releases/releases/tag/v0.10.2)** — testnet
 pre-release, published 4 December 2026.
 
 | File | For |
 |---|---|
-| `PQWERAI-Wallet-Full-0.10.1-win-x64.msi` | Windows: the wallet with optional node, mining and AI sharing. Use this one if you have the node or AI sharing, which includes everyone on 0.9.4. |
-| `PQWERAI-Wallet-0.10.1-win-x64.msi` | Windows: the wallet only, for a new installation |
-| `pqwerai-wallet-cli-0.10.1-linux-x64.tar.gz` | Linux: command line only |
+| `PQWERAI-Wallet-Full-0.10.2-win-x64.msi` | Windows: the wallet with optional node, mining and AI sharing. Use this one if you have the node or AI sharing, which includes everyone on 0.9.4. |
+| `PQWERAI-Wallet-0.10.2-win-x64.msi` | Windows: the wallet only, for a new installation |
+| `pqwerai-wallet-cli-0.10.2-linux-x64.tar.gz` | Linux: command line only |
 
 **Upgrading?** Write down your recovery phrase first. Upgrading has not been tested on a separate PC yet.
 
@@ -23,7 +23,7 @@ Download the files from the release page, which also lists the known limits.
 Every release lists the SHA-256 of each file in `SHA256SUMS`. Check the file you downloaded before running it:
 
 ```powershell
-Get-FileHash .\PQWERAI-Wallet-Full-0.10.1-win-x64.msi -Algorithm SHA256
+Get-FileHash .\PQWERAI-Wallet-Full-0.10.2-win-x64.msi -Algorithm SHA256
 ```
 
 The files are not code-signed yet, so Windows SmartScreen may warn you and Smart App Control may block the wallet.
